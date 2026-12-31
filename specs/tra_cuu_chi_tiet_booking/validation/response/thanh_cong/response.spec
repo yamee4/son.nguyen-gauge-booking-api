@@ -4,7 +4,7 @@
 
 ## Khi booking tồn tại thì response trả đủ thông tin
 
-tags: tra_cuu_chi_tiet_booking, validation, response, thanh_cong, S2, A3, P3
+tags: S2, A3, tra_cuu_chi_tiet_booking, validation, response, thanh_cong
 
 Precondition:
 

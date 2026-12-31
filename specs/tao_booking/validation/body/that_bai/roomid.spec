@@ -22,7 +22,7 @@
 
 ## Khi roomid không hợp lệ
 
-tags: tao_booking, validation, body, that_bai, roomid, S2, A2, P2
+tags: S2, A2, tao_booking, validation, body, that_bai, roomid
 
 Precondition:
 

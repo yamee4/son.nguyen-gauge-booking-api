@@ -4,7 +4,7 @@
 
 ## Khi đi hết luồng từ tra cứu phòng đến tra cứu lại booking
 
-tags: luong_dat_phong, business, thanh_cong, S1, A1, P0
+tags: S1, A1, luong_dat_phong, business, thanh_cong
 
 Bước 1: Tra cứu phòng đã booking
 

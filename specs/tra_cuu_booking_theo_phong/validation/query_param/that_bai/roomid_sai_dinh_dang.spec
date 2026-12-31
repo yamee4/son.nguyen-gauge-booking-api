@@ -12,7 +12,7 @@
 
 ## Khi roomid sai định dạng
 
-tags: tra_cuu_booking_theo_phong, validation, query_param, that_bai, roomid, S3, A3, P4
+tags: S3, A3, tra_cuu_booking_theo_phong, validation, query_param, that_bai, roomid
 
 Precondition:
 

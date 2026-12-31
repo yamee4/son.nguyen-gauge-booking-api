@@ -4,7 +4,7 @@
 
 ## Khi phòng không tồn tại
 
-tags: tra_cuu_booking_theo_phong, business, that_bai, S3, A3, P4
+tags: S3, A3, tra_cuu_booking_theo_phong, business, that_bai
 
 Precondition:
 

@@ -12,7 +12,7 @@
    |107 |"Anne-Marie"|"Smith"      |"2027-09-20"          |"2027-09-21"           |
 
 ## Khi tên khách có ký tự đặc biệt
-tags: tao_booking, business, thanh_cong, S2, A2, P2
+tags: S2, A2, tao_booking, business, thanh_cong
 
 Bước 1: Tạo booking
 

@@ -22,7 +22,7 @@
 
 ## Khi checkin không hợp lệ
 
-tags: tra_cuu_phong_da_booking, validation, query_param, that_bai, checkin, S3, A2, P3
+tags: S3, A2, tra_cuu_phong_da_booking, validation, query_param, that_bai, checkin
 
 Bước 1: Tra cứu phòng đã booking
 

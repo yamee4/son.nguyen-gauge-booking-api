@@ -1,6 +1,6 @@
 # Validation - Response - Tạo booking thất bại
 
-tags: tao_booking, validation, response, that_bai, S3, A2, P3
+tags: S3, A2, tao_booking, validation, response, that_bai
 
 Precondition:
 

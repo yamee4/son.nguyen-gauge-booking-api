@@ -12,7 +12,7 @@ Theo doc Postman của CreateBooking, `email` và `phone` là không bắt buộ
 
 ## Khi thiếu field không bắt buộc
 
-tags: tao_booking, validation, body, thanh_cong, S2, A2, P2
+tags: S2, A2, tao_booking, validation, body, thanh_cong
 
 Precondition:
 

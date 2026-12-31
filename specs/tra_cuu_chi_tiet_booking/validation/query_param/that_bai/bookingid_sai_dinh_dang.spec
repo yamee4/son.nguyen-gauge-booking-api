@@ -12,7 +12,7 @@
 
 ## Khi mã booking sai định dạng
 
-tags: tra_cuu_chi_tiet_booking, validation, query_param, that_bai, bookingid, S3, A3, P4
+tags: S3, A3, tra_cuu_chi_tiet_booking, validation, query_param, that_bai, bookingid
 
 Precondition:
 

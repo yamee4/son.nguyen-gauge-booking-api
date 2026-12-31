@@ -4,7 +4,7 @@
 
 ## Khi phòng 1 có hai booking trong khoảng ngày
 
-tags: tra_cuu_phong_da_booking, business, thanh_cong, S3, A2, P3
+tags: S3, A2, tra_cuu_phong_da_booking, business, thanh_cong
 
 Precondition:
 

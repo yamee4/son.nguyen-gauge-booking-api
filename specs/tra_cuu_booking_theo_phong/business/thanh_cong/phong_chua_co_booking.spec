@@ -4,7 +4,7 @@
 
 ## Khi phòng chưa có booking nào
 
-tags: tra_cuu_booking_theo_phong, business, thanh_cong, S3, A3, P4
+tags: S3, A3, tra_cuu_booking_theo_phong, business, thanh_cong
 
 Precondition: phòng 3 chưa có booking nào. Nếu phòng 3 đã có booking thì đổi sang phòng khác còn trống lịch.
 

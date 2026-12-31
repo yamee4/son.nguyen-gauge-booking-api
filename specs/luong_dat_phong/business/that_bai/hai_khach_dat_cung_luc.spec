@@ -4,7 +4,7 @@
 
 ## Khi hai khách bấm đặt cùng phòng cùng lúc
 
-tags: luong_dat_phong, business, that_bai, S1, A2, P1
+tags: S1, A2, luong_dat_phong, business, that_bai
 
 Bước 1: Hai khách cùng lúc tạo booking
 

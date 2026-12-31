@@ -4,7 +4,7 @@
 
 ## Khi có phòng đã booking thì response đúng cấu trúc
 
-tags: tra_cuu_phong_da_booking, validation, response, thanh_cong, S2, A2, P2
+tags: S2, A2, tra_cuu_phong_da_booking, validation, response, thanh_cong
 
 Precondition:
 

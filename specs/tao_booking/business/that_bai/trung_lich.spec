@@ -18,7 +18,7 @@
 
 ## Khi khoảng ngày trùng với booking đã có
 
-tags: tao_booking, business, that_bai, S1, A2, P1
+tags: S1, A2, tao_booking, business, that_bai
 
 Precondition:
 

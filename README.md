@@ -109,11 +109,28 @@ mvn test-compile gauge:execute -DspecsDir=specs/tao_booking,specs/luong_dat_phon
 Chạy theo tag:
 
 ```bash
-mvn test-compile gauge:execute -DspecsDir=specs -Dtags="P0 | P1"
+mvn test-compile gauge:execute -DspecsDir=specs -Dtags="S1"
+mvn test-compile gauge:execute -DspecsDir=specs -Dtags="S1 & A2"
 mvn test-compile gauge:execute -DspecsDir=specs -Dtags="tao_booking & validation"
 ```
 
-Các tag có thể dùng: tên nhóm (`tao_booking`, `luong_dat_phong`...), `validation`, `business`, `thanh_cong`, `that_bai`, và mức độ ưu tiên từ `P0` (cao nhất) đến `P4`.
+Các tag có thể dùng: tên nhóm (`tao_booking`, `luong_dat_phong`...), `validation`, `business`, `thanh_cong`, `that_bai`, và hai tag mức độ đứng đầu dòng `tags:` của mỗi spec, ví dụ `tags: S1, A2, tao_booking, business, that_bai`.
+
+Severity: mức ảnh hưởng tới người dùng nếu case fail.
+
+| Tag | Ý nghĩa |
+|---|---|
+| `S1` | Không dùng được và không có cách khác: không đặt được phòng, hai khách trùng phòng, lộ thông tin khách |
+| `S2` | Không dùng được theo cách bình thường, nhưng còn cách khác: đổi phòng, đặt lại |
+| `S3` | Vẫn dùng được nhưng bất tiện: nhận dữ liệu sai, báo lỗi chưa đúng |
+
+Area: phạm vi ảnh hưởng.
+
+| Tag | Ý nghĩa |
+|---|---|
+| `A1` | Hơn hai chức năng chính: luồng đặt phòng đầy đủ (`di_het_luong.spec`) |
+| `A2` | Chức năng chính: `tao_booking`, `tra_cuu_phong_da_booking`, `tra_cuu_lich_dat_phong`, các spec còn lại của `luong_dat_phong` |
+| `A3` | Chức năng phụ, chỉ admin dùng: `tra_cuu_chi_tiet_booking`, `tra_cuu_booking_theo_phong` |
 
 Chạy lại các case fail của lần chạy gần nhất:
 

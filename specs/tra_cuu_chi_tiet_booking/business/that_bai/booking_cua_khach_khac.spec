@@ -4,7 +4,7 @@
 
 ## Khi chọn booking của khách khác mà chưa đăng nhập
 
-tags: tra_cuu_chi_tiet_booking, business, that_bai, S1, A3, P2
+tags: S1, A3, tra_cuu_chi_tiet_booking, business, that_bai
 
 Precondition:
 

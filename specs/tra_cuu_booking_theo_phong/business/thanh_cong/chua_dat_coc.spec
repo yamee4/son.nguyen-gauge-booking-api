@@ -4,7 +4,7 @@
 
 ## Khi booking chưa đặt cọc
 
-tags: tra_cuu_booking_theo_phong, business, thanh_cong, S2, A3, P3
+tags: S2, A3, tra_cuu_booking_theo_phong, business, thanh_cong
 
 Precondition:
 

@@ -4,7 +4,7 @@
 
 ## Khi gửi sai định dạng dữ liệu
 
-tags: tao_booking, validation, header, that_bai, S3, A2, P3
+tags: S3, A2, tao_booking, validation, header, that_bai
 
 Precondition:
 
@@ -31,7 +31,7 @@ Bước 2: Kiểm tra booking không được lưu
 
 ## Khi không khai báo định dạng dữ liệu
 
-tags: tao_booking, validation, header, that_bai, S3, A2, P3
+tags: S3, A2, tao_booking, validation, header, that_bai
 
 Precondition:
 

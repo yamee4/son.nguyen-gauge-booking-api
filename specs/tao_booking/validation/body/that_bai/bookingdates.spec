@@ -9,7 +9,7 @@
    |74  |"2027-08-01"  |                       |
 
 
-tags: tao_booking, validation, body, that_bai, bookingdates, S2, A2, P2
+tags: S2, A2, tao_booking, validation, body, that_bai, bookingdates
 
 Precondition:
 

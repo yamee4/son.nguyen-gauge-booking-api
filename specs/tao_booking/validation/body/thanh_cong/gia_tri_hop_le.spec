@@ -28,7 +28,7 @@
 
 ## Khi các field có giá trị hợp lệ
 
-tags: tao_booking, validation, body, thanh_cong, S2, A2, P2
+tags: S2, A2, tao_booking, validation, body, thanh_cong
 
 Precondition:
 

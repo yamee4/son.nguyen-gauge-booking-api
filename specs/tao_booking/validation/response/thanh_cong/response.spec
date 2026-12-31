@@ -2,7 +2,7 @@
 
 ## Khi thông tin hợp lệ thì response trả đủ thông tin
 
-tags: tao_booking, validation, response, thanh_cong, S2, A2, P2
+tags: S2, A2, tao_booking, validation, response, thanh_cong
 
 Bước 1: Tạo booking
 
@@ -35,7 +35,7 @@ Bước 1: Tạo booking
 
 ## Khi depositpaid là false thì response giữ đúng giá trị
 
-tags: tao_booking, validation, response, thanh_cong, S2, A2, P2
+tags: S2, A2, tao_booking, validation, response, thanh_cong
 
 Bước 1: Tạo booking
 

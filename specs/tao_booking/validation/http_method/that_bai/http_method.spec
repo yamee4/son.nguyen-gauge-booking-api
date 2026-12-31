@@ -1,6 +1,6 @@
 # Validation - HTTP method - Tạo booking thất bại
 
-tags: tao_booking, validation, http_method, that_bai, S3, A2, P3
+tags: S3, A2, tao_booking, validation, http_method, that_bai
 
 Precondition:
 

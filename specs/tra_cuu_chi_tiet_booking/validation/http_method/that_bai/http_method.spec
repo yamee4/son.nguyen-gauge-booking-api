@@ -4,7 +4,7 @@
 
 ## Khi dùng sai HTTP method
 
-tags: tra_cuu_chi_tiet_booking, validation, http_method, that_bai, S3, A3, P4
+tags: S3, A3, tra_cuu_chi_tiet_booking, validation, http_method, that_bai
 
 Precondition:
 

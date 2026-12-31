@@ -26,7 +26,7 @@
 
 ## Khi checkout không hợp lệ
 
-tags: tao_booking, validation, body, that_bai, checkout, S2, A2, P2
+tags: S2, A2, tao_booking, validation, body, that_bai, checkout
 
 Precondition:
 

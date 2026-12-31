@@ -4,7 +4,7 @@
 
 ## Khi phòng 1 đã booking và khách chuyển sang phòng 2
 
-tags: luong_dat_phong, business, thanh_cong, S1, A2, P1
+tags: S1, A2, luong_dat_phong, business, thanh_cong
 
 Precondition: phòng 1 và phòng 2 chưa có booking từ 2028-08-24 đến 2028-08-26
 

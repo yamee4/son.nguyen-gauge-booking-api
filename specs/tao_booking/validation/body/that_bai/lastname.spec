@@ -22,7 +22,7 @@
 
 ## Khi lastname không hợp lệ
 
-tags: tao_booking, validation, body, that_bai, lastname, S3, A2, P3
+tags: S3, A2, tao_booking, validation, body, that_bai, lastname
 
 Precondition:
 

@@ -3,7 +3,7 @@
 
 ## Khi phòng còn trống và thông tin hợp lệ
 
-tags: tao_booking, business, thanh_cong, S1, A2, P1
+tags: S1, A2, tao_booking, business, thanh_cong
 
 Bước 1: Tạo booking
 

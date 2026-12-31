@@ -4,7 +4,7 @@
 
 ## Khi tất cả phòng còn trống thì response là danh sách rỗng
 
-tags: tra_cuu_phong_da_booking, validation, response, thanh_cong, S2, A2, P2
+tags: S2, A2, tra_cuu_phong_da_booking, validation, response, thanh_cong
 
 Precondition: không phòng nào có booking từ 2035-01-10 đến 2035-01-12
 

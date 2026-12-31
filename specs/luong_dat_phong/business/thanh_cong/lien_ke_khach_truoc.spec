@@ -4,7 +4,7 @@
 
 ## Khi khách sau nhận phòng đúng ngày khách trước trả phòng
 
-tags: luong_dat_phong, business, thanh_cong, S2, A2, P2
+tags: S2, A2, luong_dat_phong, business, thanh_cong
 
 Bước 1: Khách trước tạo booking
 

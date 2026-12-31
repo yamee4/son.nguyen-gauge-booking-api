@@ -2,7 +2,7 @@
 
 ## Khi đặt vào lịch trống giữa hai booking
 
-tags: tao_booking, business, thanh_cong, S2, A2, P2
+tags: S2, A2, tao_booking, business, thanh_cong
 
 Precondition:
 

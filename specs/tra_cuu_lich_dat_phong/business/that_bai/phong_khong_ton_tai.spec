@@ -4,7 +4,7 @@
 
 ## Khi phòng không tồn tại
 
-tags: tra_cuu_lich_dat_phong, business, that_bai, S3, A2, P3
+tags: S3, A2, tra_cuu_lich_dat_phong, business, that_bai
 
 Precondition:
 

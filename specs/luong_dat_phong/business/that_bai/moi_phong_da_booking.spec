@@ -4,7 +4,7 @@
 
 ## Khi mọi phòng đã booking trong khoảng ngày
 
-tags: luong_dat_phong, business, that_bai, S1, A2, P1
+tags: S1, A2, luong_dat_phong, business, that_bai
 
 Precondition: khách sạn chỉ có phòng 1, 2 và 3. Nếu có thêm phòng khác thì tạo thêm booking cho phòng đó.
 

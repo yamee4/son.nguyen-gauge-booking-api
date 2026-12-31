@@ -22,7 +22,7 @@
 
 ## Khi checkout không hợp lệ
 
-tags: tra_cuu_phong_da_booking, validation, query_param, that_bai, checkout, S3, A2, P3
+tags: S3, A2, tra_cuu_phong_da_booking, validation, query_param, that_bai, checkout
 
 Bước 1: Tra cứu phòng đã booking
 

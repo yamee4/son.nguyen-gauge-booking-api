@@ -4,7 +4,7 @@
 
 ## Khi thông tin khách sai thì lịch phòng không đổi
 
-tags: luong_dat_phong, business, that_bai, S3, A2, P3
+tags: S3, A2, luong_dat_phong, business, that_bai
 
 Bước 1: Tra cứu phòng đã booking
 

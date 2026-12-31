@@ -3,7 +3,7 @@
 
 ## Khi gửi token không hợp lệ
 
-tags: tao_booking, validation, header, thanh_cong, S2, A2, P2
+tags: S2, A2, tao_booking, validation, header, thanh_cong
 
 API không yêu cầu đăng nhập nên token sai vẫn tạo được booking.
 

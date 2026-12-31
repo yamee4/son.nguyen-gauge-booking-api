@@ -4,7 +4,7 @@
 
 ## Khi phòng 1 chưa ai đặt
 
-tags: tra_cuu_phong_da_booking, business, thanh_cong, S2, A2, P2
+tags: S2, A2, tra_cuu_phong_da_booking, business, thanh_cong
 
 Precondition: phòng 1 chưa có booking từ 2028-04-07 đến 2028-04-09
 

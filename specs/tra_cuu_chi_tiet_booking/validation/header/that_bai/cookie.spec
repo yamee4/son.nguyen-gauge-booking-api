@@ -10,7 +10,7 @@
 
 ## Khi chưa đăng nhập hoặc token không hợp lệ
 
-tags: tra_cuu_chi_tiet_booking, validation, header, that_bai, S1, A3, P2
+tags: S1, A3, tra_cuu_chi_tiet_booking, validation, header, that_bai
 
 Precondition:
 

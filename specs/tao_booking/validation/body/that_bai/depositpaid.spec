@@ -15,7 +15,7 @@ Giá trị trong bảng viết đúng như trong JSON. `undefined` là không g�
    |71  |1            |                                          |"2027-07-28"          |"2027-07-29"           |
 ## Khi depositpaid không hợp lệ
 
-tags: tao_booking, validation, body, that_bai, depositpaid, S3, A2, P3
+tags: S3, A2, tao_booking, validation, body, that_bai, depositpaid
 
 Precondition:
 

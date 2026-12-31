@@ -4,7 +4,7 @@
 
 ## Khi dùng sai HTTP method
 
-tags: tra_cuu_lich_dat_phong, validation, http_method, that_bai, S3, A2, P3
+tags: S3, A2, tra_cuu_lich_dat_phong, validation, http_method, that_bai
 
 Bước 1: Tra cứu lịch đặt phòng
 

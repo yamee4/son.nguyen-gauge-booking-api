@@ -2,7 +2,7 @@
 
 ## Khi không gửi body
 
-tags: tao_booking, validation, body, that_bai, S3, A2, P3
+tags: S3, A2, tao_booking, validation, body, that_bai
 
 Precondition:
 
@@ -24,7 +24,7 @@ Bước 2: Kiểm tra booking không được lưu
 
 ## Khi body là object rỗng
 
-tags: tao_booking, validation, body, that_bai, S3, A2, P3
+tags: S3, A2, tao_booking, validation, body, that_bai
 
 Precondition:
 
@@ -45,7 +45,7 @@ Bước 2: Kiểm tra booking không được lưu
 
 ## Khi body là JSON hỏng, thiếu dấu ngoặc đóng
 
-tags: tao_booking, validation, body, that_bai, S3, A2, P3
+tags: S3, A2, tao_booking, validation, body, that_bai
 
 Precondition:
 
@@ -69,7 +69,7 @@ Bước 2: Kiểm tra booking không được lưu
 
 ## Khi body là một danh sách
 
-tags: tao_booking, validation, body, that_bai, S3, A2, P3
+tags: S3, A2, tao_booking, validation, body, that_bai
 
 Precondition:
 
@@ -86,7 +86,7 @@ Bước 2: Kiểm tra booking không được lưu
 
 ## Khi body nặng khoảng 1 MB
 
-tags: tao_booking, validation, body, that_bai, S3, A2, P3
+tags: S3, A2, tao_booking, validation, body, that_bai
 
 Precondition:
 
@@ -130,7 +130,7 @@ Bước 3: Tạo booking bình thường ngay sau đó
 
 ## Khi firstname, email và phone cùng sai
 
-tags: tao_booking, validation, body, that_bai, S3, A2, P3
+tags: S3, A2, tao_booking, validation, body, that_bai
 
 Precondition:
 

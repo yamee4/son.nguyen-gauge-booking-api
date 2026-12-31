@@ -1,6 +1,6 @@
 # Validation - Body field không khai báo - Tạo booking thành công
 
-tags: tao_booking, validation, body, thanh_cong, S3, A2, P3
+tags: S3, A2, tao_booking, validation, body, thanh_cong
 
 ## Khi body có thêm field không khai báo
 Bước 1: Tạo booking

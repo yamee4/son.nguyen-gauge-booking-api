@@ -4,7 +4,7 @@
 
 ## Khi phòng có hai booking cách nhau vài ngày
 
-tags: luong_dat_phong, business, thanh_cong, S2, A2, P2
+tags: S2, A2, luong_dat_phong, business, thanh_cong
 
 Bước 1: Tạo booking A
 

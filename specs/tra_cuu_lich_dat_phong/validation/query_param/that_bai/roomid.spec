@@ -18,7 +18,7 @@
 
 ## Khi roomid không hợp lệ
 
-tags: tra_cuu_lich_dat_phong, validation, query_param, that_bai, roomid, S3, A2, P3
+tags: S3, A2, tra_cuu_lich_dat_phong, validation, query_param, that_bai, roomid
 
 Bước 1: Tra cứu lịch đặt phòng
 

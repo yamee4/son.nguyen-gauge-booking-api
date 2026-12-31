@@ -5,7 +5,7 @@
 
 ## Khi một khách bấm đặt hai lần liên tiếp
 
-tags: luong_dat_phong, business, that_bai, S2, A2, P2
+tags: S2, A2, luong_dat_phong, business, that_bai
 
 Bước 1: Tạo booking
 

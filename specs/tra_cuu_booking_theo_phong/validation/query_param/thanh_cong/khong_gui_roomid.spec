@@ -4,7 +4,7 @@
 
 ## Khi không gửi roomid
 
-tags: tra_cuu_booking_theo_phong, validation, query_param, thanh_cong, roomid, S3, A3, P4
+tags: S3, A3, tra_cuu_booking_theo_phong, validation, query_param, thanh_cong, roomid
 
 Precondition:
 

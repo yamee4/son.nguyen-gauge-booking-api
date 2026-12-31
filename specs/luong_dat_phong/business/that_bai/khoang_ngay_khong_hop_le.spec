@@ -10,7 +10,7 @@
 
 ## Khi khoảng ngày không hợp lệ ở cả bước tra cứu và bước đặt phòng
 
-tags: luong_dat_phong, business, that_bai, S2, A2, P2
+tags: S2, A2, luong_dat_phong, business, that_bai
 
 Bước 1: Tra cứu phòng đã booking
 

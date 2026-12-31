@@ -3,7 +3,7 @@
 
 ## Khi phòng không tồn tại
 
-tags: tao_booking, business, that_bai, S2, A2, P2
+tags: S2, A2, tao_booking, business, that_bai
 
 Precondition:
 

@@ -10,7 +10,7 @@
 
 ## Khi roomid nhỏ hơn 1
 
-tags: tra_cuu_booking_theo_phong, validation, query_param, that_bai, roomid, S3, A3, P4
+tags: S3, A3, tra_cuu_booking_theo_phong, validation, query_param, that_bai, roomid
 
 Precondition:
 
