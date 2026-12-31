@@ -87,11 +87,23 @@ Chạy toàn bộ:
 mvn test
 ```
 
-Chạy một API, hoặc một file spec:
+Chạy một API:
 
 ```bash
 mvn test-compile gauge:execute -DspecsDir=specs/tao_booking
+```
+
+Chạy một file spec:
+
+```bash
 mvn test-compile gauge:execute -DspecsDir=specs/tao_booking/business/that_bai/trung_lich.spec
+```
+
+Chạy nhiều file spec hoặc nhiều API, cách nhau bằng dấu phẩy, không có khoảng trắng:
+
+```bash
+mvn test-compile gauge:execute -DspecsDir=specs/tao_booking/business/that_bai/trung_lich.spec,specs/tao_booking/business/that_bai/phong_khong_ton_tai.spec
+mvn test-compile gauge:execute -DspecsDir=specs/tao_booking,specs/luong_dat_phong
 ```
 
 Chạy theo tag:
@@ -153,4 +165,3 @@ Kết quả thực thi API: [Google Sheet kết quả kiểm thử](https://docs
 
 Báo cáo HTML và log chi tiết không có sẵn trong repository, chúng được tạo khi chạy lệnh ở mục [Xuất báo cáo](#xuất-báo-cáo).
 
-Case Fail là case có kết quả thực tế khác mong đợi, ví dụ mong đợi 400 nhưng API trả 500 hoặc 201. Server dùng chung nên một số case có thể fail do người khác thay đổi dữ liệu.
