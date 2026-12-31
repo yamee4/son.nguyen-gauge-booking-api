@@ -2,8 +2,6 @@
 
 - 13: chọn booking của khách khác, tạo sẵn booking A, B, C thay cho booking 1, 2, 3 trong tài liệu
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
 ## Khi chọn booking của khách khác mà chưa đăng nhập
 
 tags: tra_cuu_chi_tiet_booking, business, that_bai, S1, A3, P2

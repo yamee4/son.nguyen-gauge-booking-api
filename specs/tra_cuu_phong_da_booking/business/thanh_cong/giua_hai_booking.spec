@@ -2,8 +2,6 @@
 
 - 30: lịch phòng 1 trống giữa hai booking
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
 ## Khi lịch phòng trống giữa hai booking
 
 tags: tra_cuu_phong_da_booking, business, thanh_cong, S2, A2, P2

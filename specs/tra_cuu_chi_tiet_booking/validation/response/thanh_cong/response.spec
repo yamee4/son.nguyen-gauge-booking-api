@@ -2,8 +2,6 @@
 
 - 9: booking tồn tại thì response trả đủ thông tin
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
 ## Khi booking tồn tại thì response trả đủ thông tin
 
 tags: tra_cuu_chi_tiet_booking, validation, response, thanh_cong, S2, A3, P3

@@ -1,7 +1,5 @@
 # Validation - Response - Tạo booking thành công
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống. Ngày cũ đã có booking nên API sẽ trả 409.
-
 ## Khi thông tin hợp lệ thì response trả đủ thông tin
 
 tags: tao_booking, validation, response, thanh_cong, S2, A2, P2

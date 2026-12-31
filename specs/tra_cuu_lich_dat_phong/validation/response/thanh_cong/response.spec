@@ -2,8 +2,6 @@
 
 - 8: phòng có booking thì response đúng cấu trúc
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
 ## Khi phòng có booking thì response đúng cấu trúc
 
 tags: tra_cuu_lich_dat_phong, validation, response, thanh_cong, S1, A2, P1

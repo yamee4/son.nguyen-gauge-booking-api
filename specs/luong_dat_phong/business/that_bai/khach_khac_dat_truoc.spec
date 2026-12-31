@@ -2,8 +2,6 @@
 
 - 8: phòng bị khách khác đặt trước trong lúc đang nhập thông tin
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
 ## Khi phòng bị khách khác đặt trước trong lúc đang nhập thông tin
 
 tags: luong_dat_phong, business, that_bai, S1, A2, P1

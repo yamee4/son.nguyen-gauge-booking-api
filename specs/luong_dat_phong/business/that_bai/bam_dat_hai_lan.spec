@@ -2,7 +2,6 @@
 
 - 10: một khách bấm đặt hai lần liên tiếp
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
 
 ## Khi một khách bấm đặt hai lần liên tiếp
 

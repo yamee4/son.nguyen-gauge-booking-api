@@ -2,10 +2,6 @@
 
 - 9: hai khách bấm đặt cùng phòng cùng lúc
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
-Nếu API nhận cả hai booking thì case này báo lỗi, teardown vẫn xoá cả hai booking đó.
-
 ## Khi hai khách bấm đặt cùng phòng cùng lúc
 
 tags: luong_dat_phong, business, that_bai, S1, A2, P1

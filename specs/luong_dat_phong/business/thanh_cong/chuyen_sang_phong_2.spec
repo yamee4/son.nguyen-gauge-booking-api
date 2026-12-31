@@ -2,8 +2,6 @@
 
 - 3: phòng 1 đã booking và khách chuyển sang phòng 2
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
 ## Khi phòng 1 đã booking và khách chuyển sang phòng 2
 
 tags: luong_dat_phong, business, thanh_cong, S1, A2, P1

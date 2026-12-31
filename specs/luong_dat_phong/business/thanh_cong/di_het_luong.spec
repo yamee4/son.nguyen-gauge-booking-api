@@ -2,8 +2,6 @@
 
 - 1: đi hết luồng từ tra cứu phòng đến tra cứu lại booking
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
 ## Khi đi hết luồng từ tra cứu phòng đến tra cứu lại booking
 
 tags: luong_dat_phong, business, thanh_cong, S1, A1, P0

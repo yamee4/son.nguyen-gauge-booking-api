@@ -2,8 +2,6 @@
 
 - 32: phòng 1 và phòng 2 đều đã booking
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
 ## Khi phòng 1 và phòng 2 đều đã booking
 
 tags: tra_cuu_phong_da_booking, business, thanh_cong, S2, A2, P2

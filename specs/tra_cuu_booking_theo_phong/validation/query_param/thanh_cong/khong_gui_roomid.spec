@@ -2,8 +2,6 @@
 
 - 4: không gửi roomid
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
 ## Khi không gửi roomid
 
 tags: tra_cuu_booking_theo_phong, validation, query_param, thanh_cong, roomid, S3, A3, P4

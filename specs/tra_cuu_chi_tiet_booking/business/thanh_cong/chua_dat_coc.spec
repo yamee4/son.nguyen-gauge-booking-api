@@ -2,8 +2,6 @@
 
 - 11: booking chưa đặt cọc
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
 ## Khi booking chưa đặt cọc
 
 tags: tra_cuu_chi_tiet_booking, business, thanh_cong, S2, A3, P3

@@ -2,8 +2,6 @@
 
 - 2: khách sau nhận phòng đúng ngày khách trước trả phòng
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
 ## Khi khách sau nhận phòng đúng ngày khách trước trả phòng
 
 tags: luong_dat_phong, business, thanh_cong, S2, A2, P2

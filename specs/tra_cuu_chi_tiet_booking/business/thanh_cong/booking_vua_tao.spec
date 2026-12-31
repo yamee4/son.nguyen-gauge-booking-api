@@ -2,8 +2,6 @@
 
 - 10: xem booking vừa tạo
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
    |case|$.firstname|$.lastname|$.bookingdates.checkin|$.bookingdates.checkout|
    |----|-----------|----------|----------------------|-----------------------|
    |10  |"Van Anh"  |"Nguyen"  |"2028-07-30"          |"2028-08-01"           |

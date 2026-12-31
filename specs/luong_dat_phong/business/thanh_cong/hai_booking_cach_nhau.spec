@@ -2,8 +2,6 @@
 
 - 4: phòng có hai booking cách nhau vài ngày
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
 ## Khi phòng có hai booking cách nhau vài ngày
 
 tags: luong_dat_phong, business, thanh_cong, S2, A2, P2

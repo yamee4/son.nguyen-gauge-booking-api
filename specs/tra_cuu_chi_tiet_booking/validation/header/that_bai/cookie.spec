@@ -3,8 +3,6 @@
 - 2: thiếu token
 - 3: token không hợp lệ
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
    |case|Cookie      |A.checkin |A.checkout|
    |----|------------|----------|----------|
    |2   |undefined   |2028-07-22|2028-07-23|

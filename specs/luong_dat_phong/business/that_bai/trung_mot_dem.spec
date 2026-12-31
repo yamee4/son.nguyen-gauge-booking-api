@@ -2,8 +2,6 @@
 
 - 11: khoảng ngày trùng 1 đêm với booking đã có
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
 ## Khi khoảng ngày trùng 1 đêm với booking đã có
 
 tags: luong_dat_phong, business, that_bai, S1, A2, P1

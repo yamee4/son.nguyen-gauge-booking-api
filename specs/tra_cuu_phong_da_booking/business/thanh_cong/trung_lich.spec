@@ -6,8 +6,6 @@
 - 25: nằm trong booking đã có
 - 26: bao trùm booking đã có
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
    |case|A.checkin |A.checkout|checkin   |checkout  |
    |----|----------|----------|----------|----------|
    |22  |2028-04-13|2028-04-16|2028-04-13|2028-04-16|

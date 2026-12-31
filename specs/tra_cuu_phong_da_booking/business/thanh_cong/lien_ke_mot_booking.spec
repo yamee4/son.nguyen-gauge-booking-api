@@ -3,8 +3,6 @@
 - 27: ngày nhận trùng với ngày khách trước trả phòng
 - 28: ngày trả trùng với ngày khách sau nhận phòng
 
-Trước khi chạy lại, đổi ngày sang khoảng còn trống nếu ngày cũ vẫn còn booking. API tạo booking sẽ trả 409.
-
    |case|A.checkin |A.checkout|checkin   |checkout  |
    |----|----------|----------|----------|----------|
    |27  |2028-06-02|2028-06-05|2028-06-05|2028-06-07|
