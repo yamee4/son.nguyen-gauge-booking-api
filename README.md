@@ -15,8 +15,6 @@ Kiểm thử tự động API đặt phòng của https://automationintesting.on
 
 Spec của từng API chia thành `validation` (kiểm tra request, response) và `business` (kiểm tra nghiệp vụ). Riêng luồng đặt phòng chỉ có `business`.
 
-Chưa bao gồm: kiểm tra trực tiếp trong database, kiểm thử giao diện và hiệu năng.
-
 ## Cấu trúc
 
 - `specs/`: các file Specification
@@ -24,19 +22,64 @@ Chưa bao gồm: kiểm tra trực tiếp trong database, kiểm thử giao di�
 - `src/test/java/`: mã nguồn Java
 - `data/`: dữ liệu test
 - `env/`: cấu hình môi trường
-- `ket-qua/`: báo cáo kết quả
+- `ket-qua/`: báo cáo kết quả, được tạo khi xuất báo cáo
 
 ## Cài đặt
 
-Cần có JDK 11 trở lên, Maven và Gauge. Trên macOS:
+Cần có JDK 11 trở lên, Maven và Gauge.
+
+### macOS
+
+Dùng [Homebrew](https://brew.sh):
 
 ```bash
 brew install maven gauge
+```
+
+### Windows
+
+Dùng [Chocolatey](https://chocolatey.org/install). Mở PowerShell bằng quyền Administrator (Run as administrator):
+
+```powershell
+choco install temurin21 maven gauge git
+```
+
+Cài xong, đóng cửa sổ PowerShell và mở **Git Bash** (được cài cùng `git`). Các lệnh còn lại trong README này viết cho Git Bash; một số lệnh không chạy được trong PowerShell hoặc CMD.
+
+### Linux (Ubuntu, Debian)
+
+```bash
+sudo apt update
+sudo apt install default-jdk maven curl unzip
+curl -SsL https://downloads.gauge.org/stable | sh
+```
+
+### Cài plugin và kiểm tra
+
+Thực hiện trên cả ba hệ điều hành:
+
+```bash
 gauge install java --version 1.0.5
 gauge install html-report
 ```
 
+Kiểm tra lại, `gauge version` phải liệt kê hai plugin `java (1.0.5)` và `html-report`:
+
+```bash
+java -version
+mvn -v
+gauge version
+```
+
 ## Thực thi
+
+Chạy các lệnh dưới đây tại thư mục gốc của project, máy cần có kết nối mạng. Test gọi API thật và có tạo booking trên server; booking được tự động xóa ở cuối mỗi case.
+
+Kiểm tra spec và step đã khớp nhau chưa (không gọi API):
+
+```bash
+mvn -q test-compile gauge:validate -DspecsDir=specs
+```
 
 Chạy toàn bộ:
 
@@ -44,19 +87,70 @@ Chạy toàn bộ:
 mvn test
 ```
 
-Chạy một API:
+Chạy một API, hoặc một file spec:
 
 ```bash
 mvn test-compile gauge:execute -DspecsDir=specs/tao_booking
+mvn test-compile gauge:execute -DspecsDir=specs/tao_booking/business/that_bai/trung_lich.spec
 ```
 
-Báo cáo của lần chạy mới nằm ở `reports/html-report/index.html`.
+Chạy theo tag:
+
+```bash
+mvn test-compile gauge:execute -DspecsDir=specs -Dtags="P0 | P1"
+mvn test-compile gauge:execute -DspecsDir=specs -Dtags="tao_booking & validation"
+```
+
+Các tag có thể dùng: tên nhóm (`tao_booking`, `luong_dat_phong`...), `validation`, `business`, `thanh_cong`, `that_bai`, và mức độ ưu tiên từ `P0` (cao nhất) đến `P4`.
+
+Chạy lại các case fail của lần chạy gần nhất:
+
+```bash
+mvn test-compile gauge:execute -Dflags="--failed"
+```
+
+Khi có case fail, Maven báo `BUILD FAILURE`. Báo cáo vẫn được tạo bình thường.
+
+## Xuất báo cáo
+
+Mỗi lần chạy, Gauge tự tạo báo cáo HTML ở `reports/html-report/index.html` và ghi đè báo cáo của lần trước. Mở file này bằng trình duyệt, hoặc dùng lệnh:
+
+| Hệ điều hành | Lệnh |
+|---|---|
+| macOS | `open reports/html-report/index.html` |
+| Windows (Git Bash) | `start reports/html-report/index.html` |
+| Linux | `xdg-open reports/html-report/index.html` |
+
+Xuất báo cáo và log riêng cho một nhóm vào `ket-qua/` (đổi `tao_booking` thành tên nhóm cần chạy):
+
+```bash
+api=tao_booking
+mkdir -p ket-qua
+gauge_reports_dir=ket-qua/$api mvn -q test-compile gauge:execute -DspecsDir=specs/$api -Dflags="--verbose" 2>&1 | tee ket-qua/$api.log
+```
+
+Báo cáo của nhóm nằm ở `ket-qua/<tên nhóm>/html-report/index.html`, mở tương tự như trên.
+
+Xuất báo cáo và log cho tất cả các nhóm, chạy lần lượt từng nhóm:
+
+```bash
+mkdir -p ket-qua
+for dir in specs/*/; do
+  api=$(basename "$dir")
+  gauge_reports_dir=ket-qua/$api mvn -q test-compile gauge:execute -DspecsDir=specs/$api -Dflags="--verbose" 2>&1 | tee ket-qua/$api.log
+done
+```
+
+Xem nhanh số case pass, fail của từng nhóm:
+
+```bash
+grep "Scenarios:" ket-qua/*.log
+```
 
 ## Kết quả thực thi
 
-Báo cáo HTML nằm ở `ket-qua/<tên nhóm>/html-report/index.html`, log chi tiết ở `ket-qua/<tên nhóm>.log`. GitHub không hiển thị trực tiếp HTML, vui lòng tải repository về rồi mở bằng trình duyệt.
+Kết quả thực thi API: [Google Sheet kết quả kiểm thử](https://docs.google.com/spreadsheets/d/1PvN8m1au3CUgdKvanuWNUQShMf1Qc5z_GeWKWaLgd8Q/edit?usp=sharing)
+
+Báo cáo HTML và log chi tiết không có sẵn trong repository, chúng được tạo khi chạy lệnh ở mục [Xuất báo cáo](#xuất-báo-cáo).
 
 Case Fail là case có kết quả thực tế khác mong đợi, ví dụ mong đợi 400 nhưng API trả 500 hoặc 201. Server dùng chung nên một số case có thể fail do người khác thay đổi dữ liệu.
-
-| Nhóm | Tổng | Pass | Fail |
-|---|---|---|---|
