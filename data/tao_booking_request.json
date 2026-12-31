@@ -1,0 +1,12 @@
+{
+  "roomid": 1,
+  "firstname": "John",
+  "lastname": "Smith",
+  "depositpaid": true,
+  "email": "john@test.com",
+  "phone": "012345678901",
+  "bookingdates": {
+    "checkin": "2027-03-07",
+    "checkout": "2027-03-08"
+  }
+}

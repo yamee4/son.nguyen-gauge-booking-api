@@ -1,0 +1,112 @@
+# Khách Bella tạo booking cho phòng <roomid> từ ngày <checkin> đến ngày <checkout>
+* Tạo booking với thông tin
+   |path                   |value           |
+   |-----------------------|----------------|
+   |$.roomid               |<roomid>        |
+   |$.firstname            |"Bella"         |
+   |$.lastname             |"Smith"         |
+   |$.depositpaid          |true            |
+   |$.email                |"bella@test.com"|
+   |$.phone                |"012345678901"  |
+   |$.bookingdates.checkin |<checkin>       |
+   |$.bookingdates.checkout|<checkout>      |
+
+
+# Tạo booking với email thiếu ký tự @ cho phòng <roomid> từ ngày <checkin> đến ngày <checkout>
+* Tạo booking với thông tin
+   |path                   |value          |
+   |-----------------------|---------------|
+   |$.roomid               |<roomid>       |
+   |$.firstname            |"John"         |
+   |$.lastname             |"Smith"        |
+   |$.depositpaid          |true           |
+   |$.email                |"john.test.com"|
+   |$.phone                |"012345678901" |
+   |$.bookingdates.checkin |<checkin>      |
+   |$.bookingdates.checkout|<checkout>     |
+
+
+# Khách John và khách Bella cùng lúc tạo booking cho phòng <roomid> từ ngày <checkin> đến ngày <checkout>
+* khởi tạo request với timeout bằng "30" giây
+* với headers
+   |key         |value           |
+   |------------|----------------|
+   |Content-Type|application/json|
+* với json body
+   |path                   |value          |
+   |-----------------------|---------------|
+   |$.roomid               |<roomid>       |
+   |$.firstname            |"John"         |
+   |$.lastname             |"Smith"        |
+   |$.depositpaid          |true           |
+   |$.email                |"john@test.com"|
+   |$.phone                |"012345678901" |
+   |$.bookingdates.checkin |<checkin>      |
+   |$.bookingdates.checkout|<checkout>     |
+* chuẩn bị gửi cùng lúc request "POST" đến "https://automationintesting.online/api/booking/"
+* khởi tạo request với timeout bằng "30" giây
+* với headers
+   |key         |value           |
+   |------------|----------------|
+   |Content-Type|application/json|
+* với json body
+   |path                   |value           |
+   |-----------------------|----------------|
+   |$.roomid               |<roomid>        |
+   |$.firstname            |"Bella"         |
+   |$.lastname             |"Smith"         |
+   |$.depositpaid          |true            |
+   |$.email                |"bella@test.com"|
+   |$.phone                |"012345678901"  |
+   |$.bookingdates.checkin |<checkin>       |
+   |$.bookingdates.checkout|<checkout>      |
+* chuẩn bị gửi cùng lúc request "POST" đến "https://automationintesting.online/api/booking/"
+* gửi cùng lúc các request đã chuẩn bị
+
+
+# Một khách bị từ chối vì phòng đã được đặt
+* lấy response duy nhất có status "409" trong các request gửi cùng lúc
+
+
+# Một khách đặt được phòng
+* lấy response duy nhất có status "201" trong các request gửi cùng lúc
+
+
+# Tra cứu chi tiết booking vừa tạo
+* Tra cứu chi tiết booking có mã "${:SC_bookingid}"
+
+
+# Chi tiết booking là của phòng 1, khách John Smith
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path       |type  |expression|
+   |-----------|------|----------|
+   |$.roomid   |number|1         |
+   |$.firstname|string|"John"    |
+   |$.lastname |string|"Smith"   |
+
+
+# Ghi lại danh sách phòng đã booking
+* lưu giá trị body "$" vào ":SC_phong_da_booking"
+
+
+# Danh sách phòng đã booking giống lần tra cứu trước
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path|type |expression             |
+   |----|-----|-----------------------|
+   |$   |array|${:SC_phong_da_booking}|
+
+
+# Lấy danh sách phòng
+* khởi tạo request với timeout bằng "30" giây
+* gửi request "GET" đến "https://automationintesting.online/api/room"
+
+
+# Ghi lại mã của mọi phòng
+* lưu giá trị body "$.rooms[*].roomid" vào ":SC_ma_moi_phong"
+
+
+# Mọi phòng đều có trong danh sách phòng đã booking
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path       |type |expression                      |
+   |-----------|-----|--------------------------------|
+   |$[*].roomid|array|contains all ${:SC_ma_moi_phong}|

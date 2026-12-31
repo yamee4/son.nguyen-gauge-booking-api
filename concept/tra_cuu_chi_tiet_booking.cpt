@@ -1,0 +1,90 @@
+# Tra cứu chi tiết booking A
+* Tra cứu chi tiết booking có mã "${:SC_bookingid_A}"
+
+
+# Tra cứu chi tiết booking có mã <bookingid>
+* lưu giá trị <bookingid> vào ":SC_bookingid_tra_cuu"
+* khởi tạo request với timeout bằng "30" giây
+* với headers
+   |key   |value             |
+   |------|------------------|
+   |Cookie|token=${:SC_token}|
+* gửi request "GET" đến "https://automationintesting.online/api/booking/${:SC_bookingid_tra_cuu}"
+
+
+# Tra cứu chi tiết booking A bằng method <method>
+* khởi tạo request với timeout bằng "30" giây
+* với headers
+   |key   |value             |
+   |------|------------------|
+   |Cookie|token=${:SC_token}|
+* gửi request <method> đến "https://automationintesting.online/api/booking/${:SC_bookingid_A}"
+
+
+# Tra cứu chi tiết booking A với headers <headers>
+* khởi tạo request với timeout bằng "30" giây
+* với headers <headers>
+* gửi request "GET" đến "https://automationintesting.online/api/booking/${:SC_bookingid_A}"
+
+
+# Khách chưa đăng nhập tra cứu chi tiết booking A
+* khởi tạo request với timeout bằng "30" giây
+* gửi request "GET" đến "https://automationintesting.online/api/booking/${:SC_bookingid_A}"
+
+
+# Khách chưa đăng nhập tra cứu chi tiết booking B
+* khởi tạo request với timeout bằng "30" giây
+* gửi request "GET" đến "https://automationintesting.online/api/booking/${:SC_bookingid_B}"
+
+
+# Khách chưa đăng nhập tra cứu chi tiết booking C
+* khởi tạo request với timeout bằng "30" giây
+* gửi request "GET" đến "https://automationintesting.online/api/booking/${:SC_bookingid_C}"
+
+
+# Ghi lại thông tin chi tiết của booking A
+* Tra cứu chi tiết booking A
+* kiểm tra status bằng "200"
+* lưu giá trị body "$" vào ":SC_chi_tiet_booking"
+
+
+# Thông tin chi tiết của booking A không thay đổi
+* Tra cứu chi tiết booking A
+* kiểm tra status bằng "200"
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path|type  |expression             |
+   |----|------|-----------------------|
+   |$   |object|${:SC_chi_tiet_booking}|
+
+
+# Chi tiết booking có firstname <firstname> và lastname <lastname>
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path       |type  |expression |
+   |-----------|------|-----------|
+   |$.firstname|string|<firstname>|
+   |$.lastname |string|<lastname> |
+
+
+# Chi tiết booking có ngày nhận phòng <checkin> và ngày trả phòng <checkout>
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path                   |type  |expression|
+   |-----------------------|------|----------|
+   |$.bookingdates.checkin |string|<checkin> |
+   |$.bookingdates.checkout|string|<checkout>|
+
+
+# Chi tiết booking cho thấy khách chưa đặt cọc
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path         |type|expression|
+   |-------------|----|----------|
+   |$.depositpaid|bool|false     |
+
+
+# Phòng <roomid> không có booking mã 99999
+* Tra cứu booking theo phòng <roomid>
+* kiểm tra status bằng "200"
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path                   |type |expression        |
+   |-----------------------|-----|------------------|
+   |$.bookings             |array|not null          |
+   |$.bookings[*].bookingid|array|not contains 99999|

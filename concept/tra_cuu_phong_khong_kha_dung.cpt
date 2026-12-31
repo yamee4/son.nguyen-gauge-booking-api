@@ -1,0 +1,53 @@
+# Tra cứu phòng đã booking từ ngày <checkin> đến ngày <checkout>
+* Tra cứu phòng đã booking với thông tin
+   |key     |value     |
+   |--------|----------|
+   |checkin |<checkin> |
+   |checkout|<checkout>|
+
+
+# Tra cứu phòng đã booking với thông tin <thongTin>
+* Tra cứu phòng đã booking bằng method "GET" với thông tin <thongTin>
+
+
+# Tra cứu phòng đã booking bằng method <method> với thông tin <thongTin>
+* khởi tạo request với timeout bằng "30" giây
+* với query params <thongTin>
+* gửi request <method> đến "https://automationintesting.online/api/booking/unavailable"
+
+
+# Phòng 1 có trong danh sách phòng đã booking
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path       |type |expression|
+   |-----------|-----|----------|
+   |$[*].roomid|array|contains 1|
+
+
+# Phòng 1 không có trong danh sách phòng đã booking
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path       |type |expression    |
+   |-----------|-----|--------------|
+   |$          |array|not null      |
+   |$[*].roomid|array|not contains 1|
+
+
+# Phòng 1 chỉ xuất hiện một lần trong danh sách phòng đã booking
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path                    |type |expression|
+   |------------------------|-----|----------|
+   |$[?(@.roomid==1)].roomid|array|[1]       |
+
+
+# Phòng 2 có trong danh sách phòng đã booking
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path       |type |expression|
+   |-----------|-----|----------|
+   |$[*].roomid|array|contains 2|
+
+
+# Phòng 2 không có trong danh sách phòng đã booking
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path       |type |expression    |
+   |-----------|-----|--------------|
+   |$          |array|not null      |
+   |$[*].roomid|array|not contains 2|

@@ -1,0 +1,52 @@
+# Tra cứu lịch đặt của phòng <roomid>
+* Tra cứu lịch đặt phòng với thông tin
+   |key   |value   |
+   |------|--------|
+   |roomid|<roomid>|
+
+
+# Tra cứu lịch đặt phòng với thông tin <thongTin>
+* Tra cứu lịch đặt phòng bằng method "GET" với thông tin <thongTin>
+
+
+# Tra cứu lịch đặt phòng bằng method <method> với thông tin <thongTin>
+* khởi tạo request với timeout bằng "30" giây
+* với query params <thongTin>
+* gửi request <method> đến "https://automationintesting.online/api/booking/summary"
+
+
+# Lịch phòng có booking từ ngày <checkin> đến ngày <checkout>
+* lưu giá trị <checkin> vào ":SC_checkin"
+* lưu giá trị <checkout> vào ":SC_checkout"
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path                                                                                                              |type |expression|
+   |------------------------------------------------------------------------------------------------------------------|-----|----------|
+   |$.bookings[?(@.bookingDates.checkin=='${:SC_checkin}' && @.bookingDates.checkout=='${:SC_checkout}')].bookingDates|array|not empty |
+
+
+# Lịch phòng có đúng một booking từ ngày <checkin> đến ngày <checkout>
+* lưu giá trị <checkin> vào ":SC_checkin"
+* lưu giá trị <checkout> vào ":SC_checkout"
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path                                                                                                              |type |expression                                                 |
+   |------------------------------------------------------------------------------------------------------------------|-----|-----------------------------------------------------------|
+   |$.bookings[?(@.bookingDates.checkin=='${:SC_checkin}' && @.bookingDates.checkout=='${:SC_checkout}')].bookingDates|array|[{"checkin":"${:SC_checkin}","checkout":"${:SC_checkout}"}]|
+
+
+# Lịch phòng không có booking từ ngày <checkin> đến ngày <checkout>
+* lưu giá trị <checkin> vào ":SC_checkin"
+* lưu giá trị <checkout> vào ":SC_checkout"
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path                                                                                                              |type |expression|
+   |------------------------------------------------------------------------------------------------------------------|-----|----------|
+   |$.bookings                                                                                                        |array|not null  |
+   |$.bookings[?(@.bookingDates.checkin=='${:SC_checkin}' && @.bookingDates.checkout=='${:SC_checkout}')].bookingDates|array|empty     |
+
+
+# Lịch phòng không có booking nào trả phòng ngày <checkout>
+* lưu giá trị <checkout> vào ":SC_checkout"
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path                               |type |expression                  |
+   |-----------------------------------|-----|----------------------------|
+   |$.bookings                         |array|not null                    |
+   |$.bookings[*].bookingDates.checkout|array|not contains ${:SC_checkout}|

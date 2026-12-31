@@ -1,0 +1,82 @@
+# Tra cứu booking theo phòng <roomid>
+* Tra cứu booking theo phòng với thông tin
+   |key   |value   |
+   |------|--------|
+   |roomid|<roomid>|
+
+
+# Tra cứu booking theo phòng với thông tin <thongTin>
+* Tra cứu booking theo phòng bằng method "GET" với thông tin <thongTin>
+
+
+# Tra cứu booking theo phòng bằng method <method> với thông tin <thongTin>
+* khởi tạo request với timeout bằng "30" giây
+* với headers
+   |key   |value             |
+   |------|------------------|
+   |Cookie|token=${:SC_token}|
+* với query params <thongTin>
+* gửi request <method> đến "https://automationintesting.online/api/booking/"
+
+
+# Tra cứu booking theo phòng <roomid> với headers <headers>
+* khởi tạo request với timeout bằng "30" giây
+* với headers <headers>
+* với query params
+   |key   |value   |
+   |------|--------|
+   |roomid|<roomid>|
+* gửi request "GET" đến "https://automationintesting.online/api/booking/"
+
+
+# Danh sách booking có booking A đúng một lần
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path                                                    |type |expression          |
+   |--------------------------------------------------------|-----|--------------------|
+   |$.bookings[?(@.bookingid==${:SC_bookingid_A})].bookingid|array|[${:SC_bookingid_A}]|
+
+
+# Booking A trong danh sách là của phòng <roomid>, khách <firstname> <lastname>
+* lưu giá trị <roomid> vào ":SC_roomid"
+* lưu giá trị <firstname> vào ":SC_firstname"
+* lưu giá trị <lastname> vào ":SC_lastname"
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path                                                    |type |expression          |
+   |--------------------------------------------------------|-----|--------------------|
+   |$.bookings[?(@.bookingid==${:SC_bookingid_A})].roomid   |array|[${:SC_roomid}]     |
+   |$.bookings[?(@.bookingid==${:SC_bookingid_A})].firstname|array|["${:SC_firstname}"]|
+   |$.bookings[?(@.bookingid==${:SC_bookingid_A})].lastname |array|["${:SC_lastname}"] |
+
+
+# Booking A trong danh sách có ngày nhận phòng <checkin> và ngày trả phòng <checkout>
+* lưu giá trị <checkin> vào ":SC_checkin"
+* lưu giá trị <checkout> vào ":SC_checkout"
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path                                                                |type |expression         |
+   |--------------------------------------------------------------------|-----|-------------------|
+   |$.bookings[?(@.bookingid==${:SC_bookingid_A})].bookingdates.checkin |array|["${:SC_checkin}"] |
+   |$.bookings[?(@.bookingid==${:SC_bookingid_A})].bookingdates.checkout|array|["${:SC_checkout}"]|
+
+
+# Booking A trong danh sách chưa đặt cọc
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path                                                      |type |expression|
+   |----------------------------------------------------------|-----|----------|
+   |$.bookings[?(@.bookingid==${:SC_bookingid_A})].depositpaid|array|[false]   |
+
+
+# Danh sách booking là danh sách rỗng
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path      |type |expression|
+   |----------|-----|----------|
+   |$.bookings|array|empty     |
+
+
+# Phòng 3 tồn tại
+* khởi tạo request với timeout bằng "30" giây
+* gửi request "GET" đến "https://automationintesting.online/api/room"
+* kiểm tra status bằng "200"
+* kiểm tra body response thỏa các điều kiện trong bảng
+   |path             |type |expression|
+   |-----------------|-----|----------|
+   |$.rooms[*].roomid|array|contains 3|
